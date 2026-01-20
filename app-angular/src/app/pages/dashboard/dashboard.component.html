@@ -1,0 +1,6 @@
+<p>dashboard works!</p>
+<a routerLink="/user" >user route</a> <br>
+<!-- <a [routerLink]="['/admin']" *hasRole="'ROLE_ADMIN'" >admin route</a>-->
+<a routerLink="/admin" *ngIf="token.hasRole('ROLE_ADMIN')" >admin route</a> <br>
+
+<button class="btn btn-secondary" (click)="logout()">Logout</button>

@@ -1,0 +1,9 @@
+<h2>FOR ADMIN</h2>
+
+<p class="text-bold">Welcome {{ username }}</p>
+
+<button class="btn btn-primary" *ngIf="isAdmin" (click)="admin()">Admin Area</button>
+<button class="btn btn-secondary" (click)="logout()">Logout</button>
+
+<hr>
+<p>{{ message }}</p>
